@@ -13,7 +13,7 @@ window.SITE = {
   "practiceName": "護理師國考練習本",
   "practiceIcon": "🩺",
   "heroArt": "nurseCap",
-  "practiceDesc": "105~115 年歷屆 8,480 題 · 分科分年 · 狀態追蹤 (詳解陸續補上)",
+  "practiceDesc": "105~115 年歷屆 8,730 題 · 分科分年 · 狀態追蹤 (詳解陸續補上)",
   "domain": "ezpass-exam.com",
   "themeColor": "#f8f7f0",
   "aiRole": "護理師",
@@ -152,9 +152,10 @@ window.SITE = {
     "114-2",
     "114-3",
     "115-1",
-    "115-2"
+    "115-2",
+    "115-3"
   ],
-  "defaultYear": "115-2",
+  "defaultYear": "115-3",
   "domains": [
     {
       "name": "解剖生理 Anatomy & Physiology",
